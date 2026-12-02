@@ -1,4 +1,3 @@
-var demoError = 5;
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { games, featured, selectGames, toggleSaved, wrapIndex } from '../site/games.js';
