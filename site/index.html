@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eee9ff">
+  <meta name="description" content="Discover imaginative games and build your personal library.">
+  <title>Arcade Nova — Play beyond ordinary.</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar glass" aria-label="Sidebar">
+      <a class="brand" href="#discover" aria-label="Arcade Nova home"><span class="brand-icon">✳</span><span>arcade<span class="brand-accent">nova.</span><small>THE PLAY CLUB</small></span></a>
+      <div class="nav-group"><span class="nav-label">PLAYGROUND</span><button class="nav active" data-view="discover"><span>◈</span> Discover</button><button class="nav" data-view="trending"><span>↗</span> Trending</button><button class="nav" data-view="library"><span>♡</span> My library <span class="nav-count" id="library-count">0</span></button></div>
+      <div class="nav-group"><span class="nav-label">YOUR VIBE</span><button class="nav" data-genre="Adventure"><span>✧</span> Adventure</button><button class="nav" data-genre="Racing"><span>⚡</span> Racing</button><button class="nav" data-genre="Cozy"><span>☼</span> Cozy corner</button></div>
+      <div class="sidebar-bottom"><div class="mini-orbit">✦</div><div class="sidebar-promo"><span class="eyebrow">LEVEL UP YOUR DAY</span><strong>Life's a game.<br>Make it a good one.</strong><button class="link-button" id="random-game">Surprise me ↗</button></div><p class="side-footer">ARCADE NOVA © 2026</p></div>
+    </aside>
+    <main class="workspace" id="discover">
+      <header class="topbar"><div><div class="breadcrumb">Playground <span>/</span> <b id="breadcrumb">Discover</b></div><p class="welcome">Your next obsession is waiting. <span>✦</span></p></div><div class="header-actions"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find your next game" aria-label="Search games"><kbd>/</kbd></label><button class="avatar" id="profile-button" title="View your library" aria-label="View your library">N<span></span></button></div></header>
+      <section class="hero" aria-label="Featured games" id="hero">
+        <img id="hero-art" class="hero-art" src="art/hero-orbit.svg" alt="" fetchpriority="high">
+        <div class="hero-content"><div class="hero-tag"><span class="live-dot"></span> <span id="hero-tag">EDITOR'S PICK · 01 / 03</span></div><p class="hero-kicker" id="hero-kicker">THE UNIVERSE IS YOURS.</p><h1 id="hero-title">Play beyond<br><em>ordinary.</em></h1><p class="hero-desc" id="hero-desc">Lose yourself in worlds worth getting lost in. Discover handpicked adventures, unreal worlds and your next favorite game.</p><div class="hero-buttons"><button class="primary" id="hero-details">Explore the game <span>↗</span></button><button class="secondary" id="hero-save" aria-label="Save featured game">♡</button></div></div>
+        <div class="hero-meta"><span>FEATURED WORLD</span><strong id="hero-game-name">Beyond Orbit</strong><small id="hero-game-genre">Adventure · Sci-fi</small></div>
+        <div class="hero-controls"><button id="hero-prev" aria-label="Previous featured game">‹</button><div id="hero-dots" class="dots"></div><button id="hero-next" aria-label="Next featured game">›</button></div>
+      </section>
+      <section class="quick-stats" aria-label="Game collection summary"><div class="stat glass"><div class="stat-icon lilac">✦</div><div><small>WORLDS TO EXPLORE</small><strong id="world-count">08 <span>games</span></strong></div></div><div class="stat glass"><div class="stat-icon mint">↗</div><div><small>COMMUNITY FAVORITES</small><strong>Top picks <span>this week</span></strong></div></div><div class="stat glass"><div class="stat-icon peach">♡</div><div><small>YOUR COLLECTION</small><strong id="saved-stat">00 <span>saved</span></strong></div></div></section>
+      <section class="catalog" aria-labelledby="section-title"><div class="section-header"><div><div class="eyebrow purple">THE GOOD STUFF <span>✧</span></div><h2 id="section-title">Discover new worlds<span>.</span></h2><p id="section-description">A little something for every kind of player.</p></div><button class="text-button" id="see-all">View all games ↗</button></div><div class="filter-row"><div class="filters" id="filters" aria-label="Filter by genre"></div><span id="result-count" class="result-count"></span></div><div id="game-grid" class="game-grid"></div></section>
+      <footer class="main-footer"><span>✳ &nbsp; arcade nova.</span><span>Made for the joy of play. · Fictional game discovery demo</span></footer>
+    </main>
+  </div>
+  <dialog id="game-dialog" class="game-dialog"><button class="close-dialog" id="close-dialog" aria-label="Close game details">×</button><img id="dialog-art" alt=""><div class="dialog-body"><div class="eyebrow purple" id="dialog-genre"></div><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-info" id="dialog-info"></div><button class="primary" id="dialog-save">Save to library</button></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
